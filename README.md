@@ -82,6 +82,6 @@ python3 -m video_to_live demo/orbits.mp4 -o /tmp/live
 
 ## License
 
-[MIT](LICENSE). Victor ([@ovictor](https://github.com/ovictor)).
+[MIT](LICENSE). Victor ([@ovictor](https://x.com/ovictor)).
 
 Built by [ovictorlab](https://ovictorlab.com/en).
